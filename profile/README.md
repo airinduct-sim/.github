@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://airinductsim.com">Website</a> ·
   <a href="https://app.airinductsim.com">Open the app</a> ·
-  <a href="https://airinductsim.com/download">Download</a> ·
+  <a href="https://airinductsim.com/courses">Course</a> ·
   <a href="https://airinductsim.com/tools">Free calculators</a>
 </p>
 
@@ -36,7 +36,7 @@ building hardware.
 
 | Repo | |
 |---|---|
-| [desktop](https://github.com/airinduct-sim/desktop) | AirInduct Sim for macOS, Windows and Linux: installers and release notes |
+| [desktop](https://github.com/airinduct-sim/desktop) | Unstable preview, still in progress: AirInduct Sim for macOS, Windows and Linux |
 
 **Contact**
 
